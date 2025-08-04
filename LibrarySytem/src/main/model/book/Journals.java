@@ -1,0 +1,65 @@
+package main.model.book;
+
+import main.model.book.builder.JournalBuilder;
+
+public class Journals extends Book {
+        private final String journalSubject;
+        private final String issn;
+        private final int volume;
+        private final int issue;
+
+        public Journals(JournalBuilder builder) {
+                super(builder);
+                this.journalSubject = builder.getJournalSubject();
+                this.issn = builder.getIssn();
+                this.volume = builder.getVolume();
+                this.issue = builder.getIssue();
+        }
+
+        public String getJournalSubject() {
+                return journalSubject;
+        }
+
+        public String getIssn() {
+                return issn;
+        }
+
+        public int getVolume() {
+                return volume;
+        }
+
+        public int getIssue() {
+                return issue;
+        }
+
+        @Override
+        public void display() {
+                super.display();
+               System.out.println(String.format(
+    "Dergi Detayları:\n" +
+    "Konu: %s\n" +
+    "ISSN: %s\n" +
+    "Cilt: %d\n" +
+    "Sayı: %d\n",
+    journalSubject, issn, volume, issue));
+
+        }
+
+        @Override
+        public String toString() {
+                return String.format("Dergi{id='%s', ad='%s', konu='%s', cilt=%d, sayı=%d}",
+                        getBookID(), getTitle(), journalSubject, volume, issue);
+        }
+
+        @Override
+        public boolean equals(Object o) {
+                if (this == o) return true;
+                if (!(o instanceof Journals)) return false;
+                return super.equals(o);
+        }
+
+        @Override
+        public int hashCode() {
+                return getBookID().hashCode();
+        }
+}

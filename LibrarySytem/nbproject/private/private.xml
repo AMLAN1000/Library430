@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/view/LibraryViewTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/Main.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/book/StudyBooks.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/book/builder/JournalBuilder.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/book/enums/DefaultBooks.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/person/AuthorTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/book/Book.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/library/Library.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/person/Faculty.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/person/builder/StudentBuilder.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/view/LibraryView.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/book/JournalsTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/controller/student.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/book/enums/BookStatus.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/book/interfaces/IBorrowable.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/book/builder/StudyBookBuilder.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/person/Person.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/book/interfaces/IBorrowableTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/book/Journals.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/record/MemberRecord.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/record/MemberBuilder.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/book/interfaces/IReadableTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/controller/LibraryController.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/person/Author.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/book/StudyBooksTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/book/interfaces/IReadable.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/controller/LibraryControllerTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/book/builder/StudyBookBuilderTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/person/Reader.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/book/builder/BookBuilderTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/book/builder/JournalBuilderTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/person/enums/ReaderLimit.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/person/Student.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/book/BookTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/library/LibraryTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/book/enums/DefaultBooksTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/test/main/model/book/enums/BookStatusTest.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/book/builder/BookBuilder.java</file>
+            <file>file:/C:/Users/khair/OneDrive/Desktop/430/LibrarySytem/src/main/model/person/builder/FacultyBuilder.java</file>
+        </group>
+    </open-files>
+</project-private>
